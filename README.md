@@ -320,7 +320,7 @@ Gemini 2.5 Flash generates interactive clinical explanations with:
 
 ## 👥 Team
 
-- **Nikethana P** — Full Stack Developer
+- **Nithin K ** — Full Stack Developer
 
 ---
 
